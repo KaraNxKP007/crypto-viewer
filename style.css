@@ -1,0 +1,52 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#0f172a;
+    font-family:Arial, Helvetica, sans-serif;
+    color:white;
+    padding:30px;
+}
+
+.card{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.coin-card{
+    background:#1e293b;
+    border-radius:20px;
+    padding:25px;
+    text-align:center;
+    transition:0.3s;
+    box-shadow:0 4px 10px rgba(0,0,0,0.3);
+}
+
+.coin-card:hover{
+    transform:translateY(-8px);
+}
+
+.coin-image{
+    width:80px;
+    height:80px;
+    margin-bottom:15px;
+}
+
+.coin-card h2{
+    margin-bottom:15px;
+    font-size:24px;
+}
+
+.coin-card p{
+    margin:10px 0;
+    font-size:18px;
+}
+
+.coin-card span{
+    color:#38bdf8;
+    font-weight:bold;
+}
